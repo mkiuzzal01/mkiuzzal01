@@ -1,108 +1,140 @@
-<h1 align="center">Hi 👋 I'm MD Khairul Islam</h1>
-<h3 align="center">Full-Stack Developer | MERN Stack | Building Scalable Web Applications</h3>
-
+<!-- ===================== HEADER ===================== -->
 <p align="center">
-I enjoy transforming ideas into reliable and user-friendly web applications.  
-Focused on writing clean code, building scalable systems, and continuously learning modern technologies.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=MD%20Khairul%20Islam&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20Stack&descAlignY=58&descSize=20&animation=fadeIn" alt="header banner"/>
 </p>
 
 <p align="center">
-<img src="https://i.ibb.co.com/9vNXhV7/Modern-Minimal-Technology-Background-Banner-2.gif"/>
+  <a href="https://github.com/mkiuzzal01">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B+I'm+Khairul;I+build+web+apps+with+the+MERN+stack;Clean+code.+Scalable+systems.;Always+learning%2C+always+shipping." alt="Typing SVG"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://md-khairul-islam.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/md-khairul-islam01"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:khairul007info@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://drive.google.com/file/d/1jFRJeU0tHh4984jFtMPyiCm_aNLXeImz/view"><img src="https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
+  <a href="https://stackoverflow.com/users/24527627"><img src="https://img.shields.io/badge/Stack%20Overflow-f48024?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mkiuzzal01&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
+  <img src="https://img.shields.io/github/followers/mkiuzzal01?label=Followers&style=flat&logo=github" alt="followers"/>
 </p>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a **Full-Stack Developer specializing in the MERN stack** with experience building modern web applications from concept to deployment.
+```js
+const khairul = {
+  role: "Full-Stack Developer",
+  focus: ["MERN Stack", "REST APIs", "Responsive UI"],
+  currently: "Building with React & Next.js, sharpening backend architecture",
+  values: ["Clean code", "Maintainable systems", "Continuous learning"],
+  openTo: "Collaboration, freelance work, and impactful projects",
+};
+```
 
-I focus on writing **maintainable code**, building **responsive interfaces**, and designing **efficient backend APIs**.  
-I enjoy solving real-world problems through technology and continuously improving my development workflow.
-
-✔ Passionate about **modern web development**  
-✔ Strong interest in **scalable architecture**  
-✔ Always exploring **new tools and frameworks**
-
----
-
-# 🚀 What I'm Currently Doing
-
-- Building modern applications using **React & Next.js**
-- Developing **REST APIs with Node.js & Express**
-- Improving knowledge in **backend architecture and system design**
-- Exploring tools that improve development productivity
+I turn ideas into reliable, user-friendly web applications, from the first concept to deployment. I care about **maintainable code**, **responsive interfaces**, and **efficient backend APIs**, and I enjoy solving real-world problems with software.
 
 ---
 
-# 🧰 Tech Stack
+## 🚀 What I'm Working On
 
-### Frontend
+| | |
+|---|---|
+| 🔨 **Building** | Modern web apps with **React** and **Next.js** |
+| ⚙️ **Developing** | REST APIs with **Node.js** and **Express** |
+| 📚 **Studying** | Backend architecture and system design |
+| 🧪 **Exploring** | Tools that make my development workflow faster |
+
+---
+
+## 🧰 Tech Stack
+
+**Frontend**
+
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,tailwind,bootstrap,redux,reactnative"/>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,tailwind,bootstrap,redux,reactnative" alt="frontend"/>
 </p>
 
-### Backend
+**Backend & Databases**
+
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,nestjs,postgres,redis,spring"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,nestjs,postgres,redis,spring" alt="backend"/>
 </p>
 
-### Tools & Platforms
+**Tools & Platforms**
+
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker" alt="tools"/>
 </p>
 
-### Other Technologies
-- REST API Development  
-- Authentication (Firebase / JWT)  
-- Responsive Web Design  
-- Database Design  
-- Component-based Architecture  
+<details>
+<summary><b>🔎 Other things I work with</b></summary>
+<br>
+
+- REST API development
+- Authentication (Firebase / JWT)
+- Responsive web design
+- Database design
+- Component-based architecture
+
+</details>
 
 ---
 
-# 📊 GitHub Statistics
+## 📌 Featured Projects
+
+<!--
+  Replace these with your REAL repositories. Delete this comment when done.
+  Each card pulls live data (stars, language, description) from the repo itself.
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mkiuzzal01&theme=tokyonight&hide_border=true"/>
+  <a href="https://github.com/mkiuzzal01/YOUR-REPO-1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mkiuzzal01&repo=YOUR-REPO-1&theme=tokyonight&hide_border=true" alt="project 1"/>
+  </a>
+  <a href="https://github.com/mkiuzzal01/YOUR-REPO-2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mkiuzzal01&repo=YOUR-REPO-2&theme=tokyonight&hide_border=true" alt="project 2"/>
+  </a>
 </p>
+-->
 
-# 💻 Most Used Languages
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-# 📈 Contribution Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true"/>
-</p>
-
-
-# 📫 Contact
-
-📧 Email     : **khairul007info@gmail.com**
-
-🌐 Portfolio : https://md-khairul-islam.vercel.app
-
-📄 Resume    : https://drive.google.com/file/d/1jFRJeU0tHh4984jFtMPyiCm_aNLXeImz/view
+> 🚧 Pin your best repositories on your GitHub profile, or add them above. Real projects speak louder than any description.
 
 ---
 
-# 🌐 Connect With Me
+## 📊 GitHub Stats
 
 <p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mkiuzzal01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
+</p>
 
-<a href="https://linkedin.com/in/md-khairul-islam01">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mkiuzzal01&theme=tokyonight&hide_border=true" alt="streak"/>
+</p>
 
-<a href="https://stackoverflow.com/users/24527627">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg" width="40"/>
-</a>
-
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true" alt="activity graph"/>
 </p>
 
 ---
 
-💡 *I enjoy building meaningful software, learning new technologies, and contributing to impactful projects.*
+## 📫 Let's Connect
+
+- 📧 **Email:** [khairul007info@gmail.com](mailto:khairul007info@gmail.com)
+- 🌐 **Portfolio:** [md-khairul-islam.vercel.app](https://md-khairul-islam.vercel.app)
+- 💼 **LinkedIn:** [md-khairul-islam01](https://linkedin.com/in/md-khairul-islam01)
+- 📄 **Resume:** [View on Google Drive](https://drive.google.com/file/d/1jFRJeU0tHh4984jFtMPyiCm_aNLXeImz/view)
+
+<br>
+
+<p align="center">
+  <i>💡 I enjoy building meaningful software, learning new technologies, and contributing to impactful projects.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer"/>
+</p>
