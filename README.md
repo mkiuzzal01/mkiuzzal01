@@ -74,9 +74,17 @@ I enjoy solving real-world problems through technology and continuously improvin
 
 # 📈 Contribution Activity
 
+
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true"/>
+  <a href="https://github.com/mkiuzzal01">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true&area=true"
+      alt="Khairul's GitHub Activity Graph"
+      width="100%"
+    />
+  </a>
 </p>
+
 
 
 # 📫 Contact
