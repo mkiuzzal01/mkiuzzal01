@@ -63,53 +63,44 @@ I enjoy solving real-world problems through technology and continuously improvin
 # 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mkiuzzal01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats"/>
-  <img height="180" src="https://streak-stats.demolab.com?user=mkiuzzal01&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/mkiuzzal01?label=Followers&style=for-the-badge&logo=github&color=0ea5e9" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/mkiuzzal01?label=Total%20Stars&style=for-the-badge&logo=github&color=f59e0b" alt="Stars"/>
-  <img src="https://komarev.com/ghpvc/?username=mkiuzzal01&label=Profile%20Views&style=for-the-badge&color=6366f1" alt="Profile views"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mkiuzzal01&theme=tokyonight&hide_border=true"/>
 </p>
 
 # 💻 Most Used Languages
 
 <p align="center">
-  <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 # 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution graph"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mkiuzzal01&theme=tokyonight" alt="Profile details"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true"/>
 </p>
 
 
 # 📫 Contact
 
-<p align="center">
-  <a href="mailto:khairul007info@gmail.com"><img src="https://img.shields.io/badge/Email-khairul007info%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://md-khairul-islam.vercel.app"><img src="https://img.shields.io/badge/Portfolio-md--khairul--islam.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://drive.google.com/file/d/1jFRJeU0tHh4984jFtMPyiCm_aNLXeImz/view"><img src="https://img.shields.io/badge/Resume-View%20CV-111827?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
-</p>
+📧 Email     : **khairul007info@gmail.com**
 
-<p align="center">
-  <i>Open to collaboration, freelance work, and new opportunities. Feel free to reach out!</i>
-</p>
+🌐 Portfolio : https://md-khairul-islam.vercel.app
+
+📄 Resume    : https://drive.google.com/file/d/1jFRJeU0tHh4984jFtMPyiCm_aNLXeImz/view
 
 ---
 
 # 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/md-khairul-islam01"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/mkiuzzal01"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://stackoverflow.com/users/24527627"><img src="https://img.shields.io/badge/Stack%20Overflow-Profile-f48024?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+
+<a href="https://linkedin.com/in/md-khairul-islam01">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="https://stackoverflow.com/users/24527627">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg" width="40"/>
+</a>
+
 </p>
 
 ---
