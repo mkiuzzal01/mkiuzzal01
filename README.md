@@ -1,116 +1,140 @@
-<h1 align="center">Hi 👋 I'm MD Khairul Islam</h1>
-<h3 align="center">Full-Stack Developer | MERN Stack | Building Scalable Web Applications</h3>
+# Hi 👋, I'm MD Khairul Islam
 
-<p align="center">
-I enjoy transforming ideas into reliable and user-friendly web applications.  
-Focused on writing clean code, building scalable systems, and continuously learning modern technologies.
-</p>
+### Full-Stack Software Developer | MERN Stack | Next.js | Backend Development
 
-<p align="center">
-<img src="https://i.ibb.co.com/9vNXhV7/Modern-Minimal-Technology-Background-Banner-2.gif"/>
-</p>
+I’m a Full-Stack Software Developer with 2+ years of hands-on experience building modern web applications. I enjoy transforming ideas into practical software solutions through clean code, thoughtful architecture, and user-focused development.
 
----
+My primary focus is on React, Next.js, Node.js, NestJS, and database-driven applications. I'm also interested in Application Security, AI Security, and building secure software systems.
 
-# 👨‍💻 About Me
-
-I'm a **Full-Stack Developer specializing in the MERN stack** with experience building modern web applications from concept to deployment.
-
-I focus on writing **maintainable code**, building **responsive interfaces**, and designing **efficient backend APIs**.  
-I enjoy solving real-world problems through technology and continuously improving my development workflow.
-
-✔ Passionate about **modern web development**  
-✔ Strong interest in **scalable architecture**  
-✔ Always exploring **new tools and frameworks**
+\<p align="center">
+&#x20; \<img src="[https://i.ibb.co.com/9vNXhV7/Modern-Minimal-Technology-Background-Banner-2.gif](https://i.ibb.co.com/9vNXhV7/Modern-Minimal-Technology-Background-Banner-2.gif)" width="100%" alt="Developer banner" />
+\</p>
 
 ---
 
-# 🚀 What I'm Currently Doing
+## 👨‍💻 About Me
 
-- Building modern applications using **React & Next.js**
-- Developing **REST APIs with Node.js & Express**
-- Improving knowledge in **backend architecture and system design**
-- Exploring tools that improve development productivity
+- 💻 Full-Stack Software Developer with **2+ years of hands-on experience**.
+- 🚀 Building modern web applications using React.js, Next.js, Node.js, and NestJS.
+- 🔧 Experienced in developing REST APIs and database-driven applications.
+- 🏗️ Interested in backend architecture, system design, and scalable applications.
+- 🔐 Exploring Application Security, AI Security, and LLM Security.
+- 🧪 Working on **SlopGuard**, an early-stage npm dependency security research prototype.
+- 🎓 Final-year B.Sc. student in Computer Science & Engineering.
+- 🌱 Continuously learning and improving my software engineering skills.
 
 ---
 
-# 🧰 Tech Stack
+## 🚀 Current Focus
 
-### Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,tailwind,bootstrap,redux,reactnative"/>
-</p>
+- Developing full-stack applications with Next.js and Node.js.
+- Improving backend architecture and system design skills.
+- Exploring secure software development and dependency security.
+- Researching security risks associated with AI-generated code and dependencies.
+- Exploring AI integration and LLM-powered applications.
 
-### Backend
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,nestjs,postgres,redis,spring"/>
-</p>
+---
+
+## 🧰 Technical Skills
+
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,bootstrap,redux,reactnative](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,bootstrap,redux,reactnative)" alt="Frontend technologies" />
+\</p>
+
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,firebase,redis,spring](https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,firebase,redis,spring)" alt="Backend technologies" />
+\</p>
 
 ### Tools & Platforms
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker"/>
-</p>
 
-### Other Technologies
-- REST API Development  
-- Authentication (Firebase / JWT)  
-- Responsive Web Design  
-- Database Design  
-- Component-based Architecture  
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker)" alt="Development tools" />
+\</p>
 
----
+### Additional Technical Areas
 
-# 📊 GitHub Statistics
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mkiuzzal01&theme=tokyonight&hide_border=true"/>
-</p>
-
-# 💻 Most Used Languages
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-# 📈 Contribution Activity
-
-
-<p align="center">
-  <a href="https://github.com/mkiuzzal01">
-    <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true&area=true"
-      alt="Khairul's GitHub Activity Graph"
-      width="100%"
-    />
-  </a>
-</p>
-
-
-
-# 📫 Contact
-
-📧 Email     : **khairul007info@gmail.com**
-
-🌐 Portfolio : https://md-khairul-islam.vercel.app
-
-📄 Resume    : https://drive.google.com/file/d/1jFRJeU0tHh4984jFtMPyiCm_aNLXeImz/view
+- RESTful API Development
+- Authentication & Authorization (JWT / Firebase)
+- Database Design and Management
+- Responsive Web Development
+- State Management
+- Component-Based Architecture
+- Backend API Integration
+- Application Security Fundamentals
 
 ---
 
-# 🌐 Connect With Me
+## 🏗️ Selected Projects
 
-<p align="center">
+### 1. SlopGuard — AI Dependency Security Research
 
-<a href="https://linkedin.com/in/md-khairul-islam01">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
+An early-stage security research prototype focused on identifying potentially suspicious npm dependencies, particularly package names hallucinated by AI coding assistants.
 
-<a href="https://stackoverflow.com/users/24527627">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg" width="40"/>
-</a>
+**Technologies:** Node.js, JavaScript, TypeScript, npm Registry API.
 
-</p>
+**Research Areas:** AI Security, LLM Security, Software Supply Chain Security.
+
+### 2. Doctors Association of Bangladesh (DAB)
+
+A full-stack organizational platform. Contributed to frontend and backend development and helped architect key application components.
+
+**Technologies:** React.js, Next.js, TypeScript, Redux, Node.js, Express.js, MongoDB, Tailwind CSS.
+
+### 3. GregMat — E-learning Platform
+
+Contributed to frontend development, responsive interfaces, and interactive user experiences.
+
+**Technologies:** Next.js, TypeScript, Redux, Tailwind CSS, shadcn/ui.
+
+### 4. Vouchado — E-commerce Platform
+
+Worked on frontend development and the administrative panel.
+
+**Focus:** E-commerce interface and admin functionality.
 
 ---
 
-💡 *I enjoy building meaningful software, learning new technologies, and contributing to impactful projects.*
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=mkiuzzal01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mkiuzzal01\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=mkiuzzal01&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mkiuzzal01\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
+\</p>
+
+## 💻 Top Languages in Public Repositories
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top languages in public repositories" />
+\</p>
+
+## 📈 Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub contribution activity graph" /> \</p>
+
+---
+
+## 📫 Contact & Portfolio
+
+- 📧 **Email:** [khairul007info@gmail.com](mailto\:khairul007info@gmail.com)
+- 🌐 **Portfolio:** [md-khairul-islam.vercel.app](https://md-khairul-islam.vercel.app)
+- 📄 **Resume:** [View My Resume](https://drive.google.com/file/d/1jFRJeU0tHh4984jFtMPyiCm_aNLXeImz/view)
+- 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/md-khairul-islam01)
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://linkedin.com/in/md-khairul-islam01](https://linkedin.com/in/md-khairul-islam01)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="LinkedIn" />   \</a>   \&nbsp;   \<a href="[https://stackoverflow.com/users/24527627](https://stackoverflow.com/users/24527627)">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg)" width="40" alt="Stack Overflow" />   \</a>   \&nbsp;   \<a href="[https://github.com/mkiuzzal01](https://github.com/mkiuzzal01)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" alt="GitHub" />   \</a> \</p>
+
+---
+
+\<p align="center">   \<i>Building meaningful software, exploring new technologies, and continuously growing as an engineer.\</i> \</p>
+
+\<p align="center">   ⭐ Feel free to explore my repositories and connect with me! \</p>
