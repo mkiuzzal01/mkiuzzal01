@@ -1,14 +1,15 @@
+
 # Hi 👋, I'm MD Khairul Islam
 
 ### Full-Stack Software Developer | MERN Stack | Next.js | Backend Development
 
-I’m a Full-Stack Software Developer with 2+ years of hands-on experience building modern web applications. I enjoy transforming ideas into practical software solutions through clean code, thoughtful architecture, and user-focused development.
+I'm a Full-Stack Software Developer with 2+ years of hands-on experience building modern web applications. I enjoy transforming ideas into practical software solutions through clean code, thoughtful architecture, and user-focused development.
 
-My primary focus is on React, Next.js, Node.js, NestJS, and database-driven applications. I'm also interested in Application Security, AI Security, and building secure software systems.
+My primary focus is React, Next.js, Node.js, NestJS, and database-driven applications. I'm also interested in Application Security, AI Security, and building secure software systems.
 
-\<p align="center">
-&#x20; \<img src="[https://i.ibb.co.com/9vNXhV7/Modern-Minimal-Technology-Background-Banner-2.gif](https://i.ibb.co.com/9vNXhV7/Modern-Minimal-Technology-Background-Banner-2.gif)" width="100%" alt="Developer banner" />
-\</p>
+<p align="center">
+  <img src="https://i.ibb.co.com/9vNXhV7/Modern-Minimal-Technology-Background-Banner-2.gif" width="100%" alt="Developer banner" />
+</p>
 
 ---
 
@@ -39,21 +40,21 @@ My primary focus is on React, Next.js, Node.js, NestJS, and database-driven appl
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,bootstrap,redux,reactnative](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,bootstrap,redux,reactnative)" alt="Frontend technologies" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,bootstrap,redux,reactnative" alt="Frontend technologies" />
+</p>
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,firebase,redis,spring](https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,firebase,redis,spring)" alt="Backend technologies" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,firebase,redis,spring" alt="Backend technologies" />
+</p>
 
 ### Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker)" alt="Development tools" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker" alt="Development tools" />
+</p>
 
 ### Additional Technical Areas
 
@@ -100,29 +101,31 @@ Worked on frontend development and the administrative panel.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=mkiuzzal01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=mkiuzzal01\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mkiuzzal01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=mkiuzzal01&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mkiuzzal01\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mkiuzzal01&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ## 💻 Top Languages in Public Repositories
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top languages in public repositories" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkiuzzal01&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages in public repositories" />
+</p>
 
 ## 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub contribution activity graph" /> \</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mkiuzzal01&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+</p>
 
 ---
 
 ## 📫 Contact & Portfolio
 
-- 📧 **Email:** [khairul007info@gmail.com](mailto\:khairul007info@gmail.com)
+- 📧 **Email:** khairul007info@gmail.com
 - 🌐 **Portfolio:** [md-khairul-islam.vercel.app](https://md-khairul-islam.vercel.app)
 - 📄 **Resume:** [View My Resume](https://drive.google.com/file/d/1jFRJeU0tHh4984jFtMPyiCm_aNLXeImz/view)
 - 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/md-khairul-islam01)
@@ -131,10 +134,26 @@ Worked on frontend development and the administrative panel.
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://linkedin.com/in/md-khairul-islam01](https://linkedin.com/in/md-khairul-islam01)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="LinkedIn" />   \</a>   \&nbsp;   \<a href="[https://stackoverflow.com/users/24527627](https://stackoverflow.com/users/24527627)">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg)" width="40" alt="Stack Overflow" />   \</a>   \&nbsp;   \<a href="[https://github.com/mkiuzzal01](https://github.com/mkiuzzal01)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" alt="GitHub" />   \</a> \</p>
+<p align="center">
+  <a href="https://linkedin.com/in/md-khairul-islam01">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://stackoverflow.com/users/24527627">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg" width="40" alt="Stack Overflow" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/mkiuzzal01">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">   \<i>Building meaningful software, exploring new technologies, and continuously growing as an engineer.\</i> \</p>
+<p align="center">
+  <i>Building meaningful software, exploring new technologies, and continuously growing as an engineer.</i>
+</p>
 
-\<p align="center">   ⭐ Feel free to explore my repositories and connect with me! \</p>
+<p align="center">
+  ⭐ Feel free to explore my repositories and connect with me!
+</p>
